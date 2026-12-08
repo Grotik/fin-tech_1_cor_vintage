@@ -38,7 +38,8 @@ $$\mathrm{CoR}(t) = h(a, b, t) + r(t)$$
 │   └── quickstart.py         # Примеры запуска из Python (DataFrame, SeriesConfig, CSV)
 ├── tests/
 │   └── test_simulator.py     # Автоматические unit-тесты
-├── cor_simulation.ipynb      # Готовый Jupyter-ноутбук (Run All -> создаёт output/cor_simulated.csv и графики)
+├── cor_simulation.ipynb            # Ноутбук поверх пакета cor_simulator (Run All -> CSV, графики и записка)
+├── cor_simulation_standalone.ipynb # Полностью автономный ноутбук (работает одним файлом в Colab/Jupyter без cor_simulator/)
 ├── main.py                   # Запуск из командной строки (CLI)
 ├── requirements.txt          # Зависимости (numpy, pandas, matplotlib)
 └── README.md
@@ -140,7 +141,10 @@ python main.py \
 
 ### Вариант 4: Запуск через Jupyter-ноутбук
 
-Откройте [cor_simulation.ipynb](cor_simulation.ipynb) в VS Code / Jupyter, при необходимости измените матрицу `experiment_matrix` в разделе 2 и нажмите **Run All** — ноутбук покажет таблицу, построит графики и сохранит итоговый файл `output/cor_simulated.csv`.
+- Если скачан весь репозиторий — откройте [cor_simulation.ipynb](cor_simulation.ipynb), при необходимости измените матрицу `experiment_matrix` и нажмите **Run All**.
+- Если нужен **один автономный файл** (например, для Google Colab или сдачи в LMS без папки `cor_simulator/`) — используйте [cor_simulation_standalone.ipynb](cor_simulation_standalone.ipynb).
+
+Оба ноутбука выводят таблицу, строят графики, содержат аналитическую записку и сохраняют итоговый файл `output/cor_simulated.csv`.
 
 ---
 
